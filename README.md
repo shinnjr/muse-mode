@@ -81,4 +81,4 @@ muse-mode exec --priority p0 --mode build --workspace ~/dev/my-repo --prompt "Fi
 
 ## License
 
-MIT. Copyright (c) 2026 [James Shinn](https://jamesshinn.com).
+All Rights Reserved (Source-Available, View-Only). Copyright (c) 2026 [James Shinn](https://jamesshinn.com). See [LICENSE](LICENSE).

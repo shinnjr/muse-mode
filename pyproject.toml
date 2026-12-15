@@ -7,7 +7,7 @@ name = "muse-mode"
 version = "0.2.0"
 description = "Priority-queued macOS desktop AI bridge with hard kill switch, idle-aware focus protection, caller tracking, dead-letter caps, and atomic receipts."
 readme = "README.md"
-license = { text = "MIT" }
+license = { text = "All Rights Reserved" }
 requires-python = ">=3.11"
 authors = [{ name = "James Shinn", url = "https://jamesshinn.com" }]
 dependencies = []
