@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "muse-mode"
+version = "0.2.0"
+description = "Priority-queued macOS desktop AI bridge with hard kill switch, idle-aware focus protection, caller tracking, dead-letter caps, and atomic receipts."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+authors = [{ name = "James Shinn", url = "https://jamesshinn.com" }]
+dependencies = []
+
+[project.urls]
+Homepage = "https://jamesshinn.com/muse-mode"
+Repository = "https://github.com/shinnjr/muse-mode"
+
+[project.scripts]
+muse-mode = "muse_mode.cli:main"
+muse-desktop = "muse_mode.dispatcher:main"
+muse-run-ticket = "muse_mode.receipt_runner:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
